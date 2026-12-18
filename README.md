@@ -32,7 +32,8 @@ All project visuals and the hero portrait are configured and active:
 | **Kalinga (Screen 1)** | `images/kalinga-main-screen.png` | Elder UI with dynamic button enlargement | **Active & Live** |
 | **Kalinga (Screen 2)** | `images/kalinga-reminder-screen.png` | Voice-assisted navigation & TTS reminder schedule | **Active & Live** |
 | **Sense And Serve** | `images/sense-and-serve-gameplay.png` | 3-player cooperative gameplay (kitchen view) | **Active & Live** |
-| **Documentation (Table)** | Clean tabular view | Structured metadata, scope details, and direct Drive/PyPI links | **Clean Table (No thumbnails)** |
+| **QA documents** | Seven responsive entries | Direct links to Google Drive, PyPI and GitHub |
+| **Social preview** | `images/preview.png` | 1200 × 630 sharing card |
 
 ### Updating Image Assets
 All visual frames on the site use semantic `<figure class="visual-frame">` containers with hairline borders and captions. To replace any image with a revised version in the future, simply update or replace the corresponding file in `images/`.
@@ -69,8 +70,8 @@ This is a 100% static site requiring no build tools, bundlers, or package instal
 
 | Application Target | URL Format | Landing Behavior |
 | :--- | :--- | :--- |
-| **System Analyst / QA Intern** (Default) | `https://your-site/` or `https://your-site/#qa` | Smoothly scrolls to verified test case suites, system diagrams, usability score (3.62/4), and administrative guides. |
-| **Software Developer** | `https://your-site/#dev` | Smoothly scrolls to the ACUITY engineering showcase, PyPI package, Kalinga mobile app, and Unity networking. |
+| **System Analyst / QA Intern** | `https://miigurd.github.io/Portfolio/` or `https://miigurd.github.io/Portfolio/#qa` | Links to verified test case suites, system diagrams, usability score (3.62/4), and administrative guides. |
+| **Software Developer** | `https://miigurd.github.io/Portfolio/#dev` | Links to the ACUITY engineering showcase, PyPI package, Kalinga mobile app, and Unity networking. |
 
 ---
 
@@ -87,5 +88,5 @@ All live links and verified numbers are preserved exactly:
 - **Kalinga System Diagrams**: [Google Drive Folder](https://drive.google.com/drive/folders/1JIxBeKt9icmRiMsX_ByC7dCW30VVEY5R?usp=drive_link)
 - **Sense And Serve Playable Build & Assets**: [Google Drive Folder](https://drive.google.com/drive/folders/1D7khr120Aujl__Xniz7VR2ulC9k5aMMm?usp=drive_link)
 - **CodeChum NPC 2025 Competition Certificate**: [Google Drive File](https://drive.google.com/file/d/1s1qAl2m1uttHl5CqRiWKHfrH4avQnAui/view?usp=drive_link)
-- **Developer Resume PDF**: `./developer-resume.pdf` (Download button in hero & resumes section)
-- **QA Resume PDF**: `./qa-systems-analyst-resume.pdf` (Download button in hero & resumes section)
+- **Developer Resume PDF**: `./developer-resume.pdf` (Download link in the résumés section)
+- **QA Resume PDF**: `./qa-systems-analyst-resume.pdf` (Download link in the résumés section)
