@@ -138,7 +138,23 @@ h4, .skills-category-title, .resume-heading, #about h3 { font-size: 1.55rem; mar
 .dual-screen-grid, .phone-duo-grid { gap: 1rem }
 .visual-frame { padding: 1rem; background: var(--panel); border-radius: 12px }
 .visual-caption { padding-top: 1rem; text-align: center }
+.image-slot button { display: block; padding: 0; cursor: zoom-in; position: relative; width: 100% }
+.image-slot button::after {
+  content: "⤢";
+  position: absolute;
+  right: 8px;
+  bottom: 8px;
+  background: #201d19de;
+  color: white;
+  border-radius: 50%;
+  width: 32px;
+  line-height: 32px;
+}
 .image-slot img { border-radius: 6px }
+dialog { max-width: 95vw; background: var(--paper); border: none; border-radius: 10px; text-align: right }
+dialog::backdrop { background: #100f0ddd }
+dialog img { width: auto; max-width: 100%; max-height: 80vh; margin: auto }
+dialog button { padding: .5rem 0 1rem }
 .columns { margin-top: 2rem }
 .columns a, details, p + p { margin-top: .85rem }
 .columns a { display: inline-block }
@@ -223,6 +239,6 @@ footer { padding: 2rem 0; font-size: .88rem }
   :root { scroll-behavior: smooth }
   .hero { animation: enter .45s ease-out }
   @keyframes enter { from { opacity: .3; transform: translateY(8px) } }
-  .actions a { transition: transform .2s, background-color .2s }
-  .actions a:hover { transform: translateY(-2px) }
+  .actions a, .image-slot button { transition: transform .2s, background-color .2s }
+  .actions a:hover, .image-slot button:hover { transform: translateY(-2px) }
 }

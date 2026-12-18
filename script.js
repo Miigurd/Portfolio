@@ -65,4 +65,23 @@
   window.addEventListener('resize', highlight);
   window.addEventListener('load', highlight);
   highlight();
+
+  const viewer = document.querySelector('dialog');
+  const enlarged = viewer.querySelector('img');
+  viewer.querySelector('button').addEventListener('click', () => viewer.close());
+  viewer.addEventListener('click', event => {
+    if (event.target === viewer) viewer.close();
+  });
+  document.querySelectorAll('.image-slot img').forEach(image => {
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.setAttribute('aria-label', 'Enlarge ' + image.alt);
+    image.replaceWith(button);
+    button.append(image);
+    button.addEventListener('click', () => {
+      enlarged.src = image.src;
+      enlarged.alt = image.alt;
+      viewer.showModal();
+    });
+  });
 })();
