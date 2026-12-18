@@ -13,17 +13,7 @@
 [data-theme="dark"] { color-scheme: dark }
 [data-theme="light"] { color-scheme: light }
 * { box-sizing: border-box }
-body, p, .availability { display: flex; align-items: center; gap: 12px }
-.availability::before {
-  content: "";
-  width: 8px;
-  height: 8px;
-  border-radius: 50%;
-  background: var(--accent);
-  box-shadow: 0 0 0 5px color-mix(in srgb, var(--accent) 12%, transparent);
-  margin-left: 5px;
-}
-h1, h2, h3, h4, figure { margin: 0 }
+body, p, h1, h2, h3, h4, figure { margin: 0 }
 body {
   background: var(--paper);
   color: var(--muted);
@@ -79,7 +69,7 @@ nav a:hover, nav [aria-current] { color: var(--accent); text-decoration: underli
   gap: 5%;
   padding: clamp(54px, 6vw, 88px) 0;
 }
-.label, .availability, .portrait figcaption, .contact-label, .resume-format, h2 small, .results a {
+.label, .portrait figcaption, .contact-label, .resume-format, h2 small, .results a {
   font: 600 .72rem/1.55 Inter, Arial, sans-serif;
   text-transform: uppercase;
   letter-spacing: .115em;
